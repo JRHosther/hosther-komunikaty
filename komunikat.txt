@@ -24,5 +24,3 @@
 # pokaże się jej ponownie — np. „szacujemy do 15:00” zamiast „do 14:00”.
 #
 # ===== KOMUNIKATY (pod tą linią) =====
-rodzaj: nowość
-treść: Test komunikatu
