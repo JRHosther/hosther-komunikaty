@@ -1,0 +1,26 @@
+# KOMUNIKATY DLA KLIENTÓW HOSTHER MAIL
+#
+# Program czyta ten plik co 5 minut. Zmiana pojawia się u klientek po 5–10 minutach.
+# Linie zaczynające się od # to notatki — program ich nie pokazuje.
+# Pusty plik (same notatki) = brak komunikatów, wszystko działa.
+#
+# JAK DODAĆ KOMUNIKAT: skopiuj przykład poniżej BEZ znaków # na początku linii.
+#
+# rodzaj: awaria
+# treść: Poczta chwilowo nie działa. Naprawiamy, szacujemy do 14:00.
+#
+# RODZAJ — jedno z czterech:
+#   awaria  — czerwony pasek, widać go też na ekranie logowania
+#   prace   — żółty pasek (planowane prace, przerwa techniczna)
+#   nowość  — zwykły pasek
+#   oferta  — zwykły pasek; program pokaże nową ofertę najwyżej raz na 30 dni
+#
+# DODATKI (nie trzeba):
+#   do: 14.12.2026 18:00               — po tym czasie komunikat sam znika
+#   link: https://hosther.pl/cennik    — przycisk „Więcej” (tylko adresy hosther.pl)
+#
+# KILKA KOMUNIKATÓW NARAZ: oddziel je linią z trzema myślnikami: ---
+# Klientka może zamknąć każdy komunikat (×). Jeśli zmienisz jego treść,
+# pokaże się jej ponownie — np. „szacujemy do 15:00” zamiast „do 14:00”.
+#
+# ===== KOMUNIKATY (pod tą linią) =====
